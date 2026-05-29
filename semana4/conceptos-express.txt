@@ -1,47 +1,36 @@
 Conceptos básicos de Express – Módulo 2 Semana 1 Día 1
-
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Yary Caicedo
+Fecha: 06/05/2026
+Nombre de la rama: yary_caicedo
 
 Responde con tus propias palabras.
 
 1. ¿Qué es Express?
-
-Respuesta:
+Respuesta: Express es un framework para Node.js que facilita la creación de servidores y rutas de forma más sencilla y organizada.
 
 2. ¿Qué diferencia básica hay entre Node.js y Express?
-
-Respuesta:
+Respuesta: Node.js es el entorno que permite ejecutar JavaScript fuera del navegador, mientras que Express es una herramienta que se instala sobre Node.js para crear servidores de forma más fácil.
 
 3. ¿Qué hace el comando npm install express?
-
-Respuesta:
+Respuesta: Descarga e instala Express dentro del proyecto para poder usarlo en el servidor.
 
 4. ¿Qué hace el comando npm start en esta práctica?
-
-Respuesta:
+Respuesta: Ejecuta el archivo server.js que levanta el servidor Express en el puerto 3000.
 
 5. ¿Qué es una ruta en Express?
-
-Respuesta:
+Respuesta: Es una dirección que define cómo responde el servidor cuando recibe una solicitud en una URL específica.
 
 6. ¿Para qué usamos una ruta GET?
-
-Respuesta:
+Respuesta: Para consultar o mostrar información, como cuando abrimos una página en el navegador.
 
 7. ¿Para qué usamos una ruta POST?
-
-Respuesta:
+Respuesta: Para enviar información al servidor, como cuando enviamos una propuesta o un formulario.
 
 8. ¿Qué significa req en una ruta?
-
-Respuesta:
+Respuesta: req significa request o solicitud, y contiene toda la información que el cliente envía al servidor.
 
 9. ¿Qué significa res en una ruta?
-
-Respuesta:
+Respuesta: res significa response o respuesta, y permite al servidor enviar una respuesta de vuelta al cliente.
 
 10. ¿Cómo puede servir Express para construir herramientas de comunicación comunitaria?
-
-Respuesta:
+Respuesta: Express permite crear rutas para publicar avisos, recibir propuestas y compartir información de forma organizada, lo cual es la base para construir plataformas participativas que fortalezcan la comunicación comunitaria.

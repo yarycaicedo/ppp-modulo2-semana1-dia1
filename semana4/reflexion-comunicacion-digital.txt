@@ -1,21 +1,18 @@
 Reflexión sobre comunicación digital responsable – Módulo 2 Semana 1 Día 1
-
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
-
-Escribe una reflexión de 6 a 8 líneas respondiendo:
-
-¿Por qué una comunidad necesita herramientas digitales que permitan publicar información clara, recibir propuestas y responder con responsabilidad?
-
-En tu respuesta menciona al menos dos de estas ideas:
-
-- participación ciudadana
-- cultura de paz
-- convivencia digital
-- prevención de desinformación
-- confianza comunitaria
-- lenguaje claro
-- transparencia
+Nombre del estudiante: Yary Caicedo
+Fecha: 06/05/2026
+Nombre de la rama: yary_caicedo
 
 Respuesta:
+Una comunidad necesita herramientas digitales responsables porque la comunicación 
+es la base de la convivencia y la participación ciudadana. Cuando las personas 
+tienen acceso a información clara y verificada, pueden tomar mejores decisiones 
+y contribuir activamente al bienestar colectivo.
+La prevención de desinformación es fundamental en este proceso, ya que los rumores 
+y las noticias falsas pueden generar conflictos y desconfianza entre los miembros 
+de una comunidad. Una plataforma que publique información verificada ayuda a 
+construir una cultura de paz digital.
+Además, permitir que la comunidad envíe propuestas y reciba respuestas claras 
+fortalece la confianza comunitaria y la transparencia en la gestión de los 
+asuntos colectivos. Esto convierte la tecnología en una herramienta para la 
+democracia y la convivencia digital responsable.
